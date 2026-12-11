@@ -1,0 +1,31 @@
+[package]
+name = "whatsbot-bot"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "truks-bot"
+path = "src/main.rs"
+
+[dependencies]
+whatsbot-core.workspace = true
+whatsbot-addons.workspace = true
+whatsbot-transport-wa = { path = "../whatsbot-transport-wa" }
+dotenvy.workspace = true
+qrcode.workspace = true
+tokio.workspace = true
+wa-rs.workspace = true
+wa-rs-core.workspace = true
+wa-rs-sqlite-storage.workspace = true
+wa-rs-tokio-transport.workspace = true
+wa-rs-ureq-http.workspace = true
+
+# En musl (VPS Alpine) SQLite va estático dentro del binario: la .so del host
+# puede tener otra versión y provocar un segfault en runtime.
+[target.x86_64-unknown-linux-musl.dependencies]
+libsqlite3-sys = { version = "0.38", features = ["bundled"] }
+
+[dev-dependencies]
+tempfile.workspace = true

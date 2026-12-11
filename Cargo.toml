@@ -1,0 +1,54 @@
+[workspace]
+resolver = "3"
+members = ["crates/whatsbot-core", "crates/whatsbot-addons", "crates/whatsbot-bot", "crates/whatsbot-transport-wa"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "GPL-3.0-or-later"
+authors = ["Dicov <srdicov@gmail.com>"]
+repository = "https://github.com/SrDicov/Truks-bot"
+homepage = "https://github.com/SrDicov/Truks-bot"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tracing = "0.1"
+tempfile = "3"
+rand = "0.9"
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls", "multipart"] }
+unicode-normalization = "0.1"
+url = "2"
+zip = "4"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+fontdue = "0.9"
+qrcode = { version = "0.14", default-features = false }
+rqrr = "0.9"
+chrono = { version = "0.4", features = ["clock"] }
+base64 = "0.22"
+dotenvy = "0.15"
+fs2 = "0.4"
+md5 = "0.7"
+whatsbot-core = { path = "crates/whatsbot-core" }
+wa-rs = "0.2"
+wa-rs-core = "0.2"
+wa-rs-binary = "0.2"
+wa-rs-sqlite-storage = "0.2"
+wa-rs-tokio-transport = "0.2"
+wa-rs-ureq-http = "0.2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "signal"] }
+whatsbot-addons = { path = "crates/whatsbot-addons" }
+
+[patch.crates-io]
+wa-rs = { path = "vendor/wa-rs" }
+wa-rs-core = { path = "vendor/wa-rs-core" }
+wa-rs-proto = { path = "vendor/wa-rs-proto" }
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+opt-level = 3

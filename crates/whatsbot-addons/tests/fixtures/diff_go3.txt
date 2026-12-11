@@ -1,0 +1,43 @@
+{"fn":"parse_ves","in":"1.009,07","out":1009.07}
+{"fn":"parse_ves","in":"1,009.07","out":1009.07}
+{"fn":"parse_ves","in":"36,50","out":36.5}
+{"fn":"parse_ves","in":"36.50","out":36.5}
+{"fn":"parse_ves","in":"0,85","out":0.85}
+{"fn":"parse_ves","in":"  1.234.567,89 ","out":1234567.89}
+{"fn":"parse_ves","in":42.5,"out":42.5}
+{"fn":"parse_ves","in":"1.5","out":1.5}
+{"fn":"qr_clean","in":"\u0000hola\r\nmundo\r","out":"hola\nmundo"}
+{"fn":"qr_clean","in":"  x  ","out":"x"}
+{"fn":"qr_clean","in":"","out":""}
+{"fn":"qr_clean","in":"sin-cambios","out":"sin-cambios"}
+{"fn":"unread_parse_int","in":"42","out":42}
+{"fn":"rem_parse_int","in":"42","out":42}
+{"fn":"unread_parse_int","in":"+7","out":7}
+{"fn":"rem_parse_int","in":"+7","out":7}
+{"fn":"unread_parse_int","in":"-3","out":-3}
+{"fn":"rem_parse_int","in":"-3","out":-3}
+{"fn":"unread_parse_int","in":"12abc","out":12}
+{"fn":"rem_parse_int","in":"12abc","out":12}
+{"fn":"unread_parse_int","in":"nope","out":0}
+{"fn":"rem_parse_int","in":"nope","out":0}
+{"fn":"unread_parse_int","in":"","out":0}
+{"fn":"rem_parse_int","in":"","out":0}
+{"fn":"pretty_size","in":0,"out":"0 B"}
+{"fn":"pretty_size","in":1023,"out":"1023 B"}
+{"fn":"pretty_size","in":1024,"out":"1.0 KB"}
+{"fn":"pretty_size","in":1536,"out":"1.5 KB"}
+{"fn":"pretty_size","in":1048576,"out":"1.0 MB"}
+{"fn":"pretty_size","in":1572864,"out":"1.5 MB"}
+{"fn":"formato_miles","in":0,"out":"0"}
+{"fn":"formato_miles","in":999,"out":"999"}
+{"fn":"formato_miles","in":1000,"out":"1.000"}
+{"fn":"formato_miles","in":1234567,"out":"1.234.567"}
+{"fn":"formato_miles","in":-1500,"out":"-1.500"}
+{"fn":"fmt_ves","in":1234.5,"out":"1.234,50"}
+{"fn":"fmt_pct","in":1234.5,"out":"+1.234,50%"}
+{"fn":"fmt_ves","in":0.123,"out":"0,12"}
+{"fn":"fmt_pct","in":0.123,"out":"+0,12%"}
+{"fn":"fmt_ves","in":-5.5,"out":"-5,50"}
+{"fn":"fmt_pct","in":-5.5,"out":"-5,50%"}
+{"fn":"fmt_ves","in":0,"out":"0,00"}
+{"fn":"fmt_pct","in":0,"out":"0,00%"}

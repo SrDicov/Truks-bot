@@ -1,0 +1,25 @@
+#!/sbin/openrc-run
+
+name="truksbot"
+description="Truks-bot (WhatsApp self-bot en Rust)"
+
+command="/opt/truks-bot/truks-bot"
+command_user="truksbot:truksbot"
+directory="/opt/truks-bot"
+supervisor="supervise-daemon"
+respawn_delay=10
+respawn_period=60
+respawn_max=0
+pidfile="/run/truksbot.pid"
+output_log="/var/log/truksbot.log"
+error_log="/var/log/truksbot.log"
+
+depend() {
+	need net
+	after firewall
+}
+
+start_pre() {
+	[ -f /etc/conf.d/truksbot ] && . /etc/conf.d/truksbot
+	export BOT_ROOT WA_WEB WA_DB_PATH OWNER_NUMBERS WA_LOG_MESSAGES
+}

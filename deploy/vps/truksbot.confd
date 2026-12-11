@@ -1,0 +1,6 @@
+# Entorno del servicio. Una sola instancia por sesion de WhatsApp.
+BOT_ROOT="/opt/truks-bot"
+WA_WEB=1
+WA_DB_PATH="/opt/truks-bot/session.db"
+OWNER_NUMBERS="580000000000"
+WA_LOG_MESSAGES=1

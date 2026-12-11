@@ -1,0 +1,19 @@
+[package]
+name = "whatsbot-transport-wa"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+whatsbot-core.workspace = true
+wa-rs.workspace = true
+wa-rs-core.workspace = true
+wa-rs-binary.workspace = true
+wa-rs-sqlite-storage.workspace = true
+wa-rs-tokio-transport.workspace = true
+wa-rs-ureq-http.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

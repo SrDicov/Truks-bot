@@ -1,0 +1,22 @@
+{"fn":"pure_pn","in":"58412345678@s.whatsapp.net","out":"58412345678@s.whatsapp.net"}
+{"fn":"pure_pn","in":"58412345678:12@s.whatsapp.net","out":"58412345678@s.whatsapp.net"}
+{"fn":"pure_pn","in":"13172681498808@lid","out":"13172681498808@s.whatsapp.net"}
+{"fn":"pure_pn","in":"120363000000000000@g.us","out":"120363000000000000@s.whatsapp.net"}
+{"fn":"pure_pn","in":"","out":""}
+{"fn":"pure_pn","in":"@s.whatsapp.net","out":""}
+{"fn":"pure_pn","in":"abc","out":"abc@s.whatsapp.net"}
+{"fn":"normalize_command","in":"  DADO ","out":"dado"}
+{"fn":"normalize_command","in":"","out":""}
+{"fn":"normalize_command","in":"dado","out":"dado"}
+{"fn":"normalize_command","in":"Dádo","out":"dádo"}
+{"fn":"normalize_command","in":"!x","out":"!x"}
+{"fn":"qr_js_length","in":"","out":0}
+{"fn":"qr_js_length","in":"a","out":1}
+{"fn":"qr_js_length","in":"hola","out":4}
+{"fn":"qr_js_length","in":"😺","out":2}
+{"fn":"qr_js_length","in":"a😺b","out":4}
+{"fn":"qr_js_length","in":"🇺🇸","out":4}
+{"fn":"hash_porcentaje","in":"","out":0}
+{"fn":"hash_porcentaje","in":"a@s.whatsapp.netb@s.whatsapp.net","out":21}
+{"fn":"hash_porcentaje","in":"abc","out":0}
+{"fn":"hash_porcentaje","in":"😺x","out":27}

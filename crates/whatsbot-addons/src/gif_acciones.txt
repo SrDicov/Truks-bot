@@ -1,0 +1,368 @@
+furry	furry transformation anime	convirtió en furro a	convertidos en furros
+yuri	anime yuri couple	tuvo un romance yuri con	enamoradas
+kiss	anime kiss romantic	besó	besados
+hug	anime hug	abrazó	abrazados
+cuddle	anime cuddle	se acurrucó con	acurrucados
+handhold	anime hold hands	tomó de la mano a	tomados de la mano
+snuggle	anime snuggle	se acomodó junto a	acompañados
+nuzzle	anime nuzzle	restregó su cara contra	mimados
+caress	anime caress	acarició suavemente a	acariciados
+propose	anime propose	le propuso matrimonio a	propuestos
+love	anime love confession	le declaró amor a	amados
+flirt	anime flirting	coqueteó con	coqueteados
+wink	anime wink	le guiñó el ojo a	guiñados
+blowkiss	anime blowing kiss	lanzó un beso a	besados desde lejos
+doki	anime heart eyes	se enamoró de	enamorados
+seduce	anime seduce	sedujo a	seducidos
+marry	anime wedding	se casó con	casados
+date	anime date	tuvo una cita con	invitados a salir
+carry	anime carry princess	cargó en brazos a	cargados en brazos
+piggyback	anime piggyback	cargó en la espalda a	cargados en la espalda
+forehead	anime forehead kiss	besó la frente de	besados en la frente
+cheek	anime cheek kiss	besó la mejilla de	besados en la mejilla
+pocky	anime pocky game	jugó pocky con	retados al pocky
+pat	anime headpat	le dio palmaditas en la cabeza a	acariciados
+pet	anime pet head	le hizo cariño a	mimados
+ruffle	anime ruffle hair	despeinó a	despeinados
+boop	anime boop nose	tocó la nariz de	boopeados
+poke	anime poke	picó a	picados
+cheeks	anime pinch cheeks	pellizcó las mejillas de	pellizcados
+squish	anime squish cheeks	apretó los cachetes de	estrujados
+tickle	anime tickle	hizo cosquillas a	cosquilleados
+highfive	anime high five	chocó los cinco con	chocados los cinco
+fistbump	anime fist bump	chocó puños con	chocados puños
+handshake	anime handshake	saludó de mano a	saludados de mano
+wave	anime wave hello	saludó a	saludados
+hi	anime wave	saludó a	saludados
+bye	anime wave goodbye	se despidió de	despedidos
+greet	anime greet	dio la bienvenida a	bienvenidos
+glomp	anime glomp	se lanzó encima de	glompeados
+tackle	anime tackle hug	tacleó con abrazo a	tacleados
+cling	anime cling	se aferró a	aferrados
+slap	anime slap	abofeteó a	abofeteados
+punch	anime punch	golpeó a	golpeados
+kick	anime kick	pateó a	pateados
+smack	anime smack head	dio un zape a	zapeados
+bonk	anime bonk	dio un bonk a	bonkeados
+whack	anime whack	aporreó a	aporreados
+hit	anime hit	golpeó a	golpeados
+bite	anime bite	mordió a	mordidos
+scratch	anime scratch	arañó a	arañados
+choke	anime choke	ahorcó a	ahorcados
+strangle	anime strangle	estranguló a	estrangulados
+throw	anime throw	lanzó a	lanzados
+yeet	anime throw person	yeeteó a	yeeteados
+suplex	anime suplex	suplexeó a	suplexeados
+dropkick	anime dropkick	dio una patada voladora a	dropkickeados
+uppercut	anime uppercut	dio un uppercut a	uppercuteados
+combo	anime combo attack	hizo combo en	combeados
+knockout	anime knockout	noqueó a	noqueados
+kill	anime kill	eliminó a	eliminados
+destroy	anime destroy	destruyó a	destruidos
+stab	anime stab	apuñaló a	apuñalados
+shoot	anime shoot	disparó a	disparados
+slash	anime sword slash	cortó a	cortados
+nuke	anime explosion	nukeó a	nukeados
+boom	anime explosion	explotó junto a	explotados
+attack	anime attack	atacó a	atacados
+fight	anime fight	peleó con	peleados
+chase	anime chase	persiguió a	perseguidos
+spank	anime spank	nalgueó a	nalgueados
+squeeze	anime squeeze	apretujó a	apretujados
+headbutt	anime headbutt	dio un cabezazo a	cabezados
+elbow	anime elbow	dio un codazo a	codeados
+backhand	anime backhand	dio un revés a	golpeados con revés
+cry	anime cry	lloró con	acompañados en llanto
+sob	anime sob	sollozó frente a	acompañados en sollozos
+sad	anime sad	se entristeció por	entristecidos
+depressed	anime depressed	se deprimió por	deprimidos
+lonely	anime lonely	se sintió solo junto a	acompañados en soledad
+hurt	anime hurt	se sintió herido por	heridos
+suffer	anime suffer	sufrió por	sufridos
+pain	anime pain	sintió dolor por	doloridos
+disappoint	anime disappointed	se decepcionó de	decepcionados
+regret	anime regret	se arrepintió con	arrepentidos
+miss	anime miss catch	falló en atrapar a	no atrapados
+worry	anime worry	se preocupó por	preocupados
+nervous	anime nervous	se puso nervioso con	puestos nerviosos
+panic	anime panic	entró en pánico por	aterrorizados
+scared	anime scared	se asustó de	asustados
+fear	anime fear	le tuvo miedo a	temidos
+shiver	anime shiver	tembló por	estremecidos
+hide	anime hide scared	se escondió de	escondidos
+angry	anime angry	se enfadó con	enfadados
+rage	anime rage quit	rage quiteó por	afectados por rage quit
+mad	anime mad	se enojó con	enojados
+glare	anime glare	fulminó con la mirada a	fulminados
+death	anime death stare	miró con odio a	odiados
+pout	anime pout	hizo pucheros a	puchereados
+hmph	anime hmph	ignoró con desprecio a	despreciados
+tantrum	anime tantrum	hizo berrinche a	berrinchados
+scold	anime scold	regañó a	regañados
+yell	anime yell	gritó a	gritados
+scream	anime scream	le gritó a	gritados
+baka	anime baka	llamó idiota a	llamados idiotas
+tsun	anime tsundere	actuó tsundere con	tsundeados
+jealous	anime jealous	tuvo celos de	celados
+happy	anime happy	se alegró por	alegrados
+smile	anime smile	sonrió a	sonreídos
+grin	anime grin	sonrió ampliamente a	sonreídos
+laugh	anime laugh	se rió con	hechos reír
+lol	anime laughing	se carcajeó con	carcajeados
+giggle	anime giggle	se rió tontamente de	divertidos
+joy	anime joy	saltó de alegría con	alegrados
+excited	anime excited	se emocionó con	emocionados
+hype	anime hype	se hypeó con	hypeados
+celebrate	anime celebrate	celebró con	celebrados
+cheer	anime cheer	animó a	animados
+proud	anime proud	se enorgulleció de	enorgullecidos
+victory	anime victory	celebró victoria con	victoriosos
+win	anime win	ganó contra	derrotados
+jump	anime jump joy	saltó de alegría con	hechos saltar
+spin	anime spin happy	giró de felicidad con	hechos girar
+blush	anime blush	se sonrojó por	sonrojados
+shy	anime shy	se avergonzó con	avergonzados
+awkward	anime awkward	tuvo un momento incómodo con	incomodados
+embarrass	anime embarrassed	avergonzó a	avergonzados
+flustered	anime flustered	se puso rojo por	enrojecidos
+steam	anime steam head	le salió humo por	humeados
+lewd	anime lewd	tuvo pensamientos sucios con	deseados
+nosebleed	anime nosebleed	sangró por la nariz por	excitados
+perv	anime pervert	acosó a	acosados
+think	anime think	pensó en	pensados
+wonder	anime wonder	se preguntó sobre	cuestionados
+confused	anime confused	se confundió con	confundidos
+question	anime question mark	cuestionó a	cuestionados
+curious	anime curious	tuvo curiosidad por	investigados
+suspect	anime suspicious	sospechó de	sospechados
+doubt	anime doubt	dudó de	dudados
+shrug	anime shrug	se encogió de hombros ante	ignorados
+idk	anime shrug	no supo qué decir a	dejados en duda
+realize	anime realize	se dio cuenta por	iluminados
+eureka	anime idea	tuvo una idea por	inspirados
+smug	anime smug	miró con superioridad a	menospreciados
+smugdance	anime smug dance	bailó presumido ante	humillados
+cool	anime cool	actuó cool frente a	impresionados
+flex	anime flex	flexeó ante	flexeados
+show	anime show off	presumió ante	impresionados
+mock	anime mock	se burló de	burlados
+tease	anime tease	molestó a	molestados
+taunt	anime taunt	provocó a	provocados
+sass	anime sassy	le tiró shade a	shadeados
+sip	anime sip tea	bebió té juzgando a	juzgados
+judge	anime judging	juzgó a	juzgados
+stare	anime stare	miró fijamente a	observados
+peek	anime peek	espió a	espiados
+watch	anime watching	observó a	observados
+notice	anime notice	notó a	notados
+ignore	anime ignore	ignoró a	ignorados
+reject	anime reject	rechazó a	rechazados
+nope	anime nope	dijo nope a	negados
+disgust	anime disgust	miró con asco a	asqueados
+cringe	anime cringe	le dio cringe por	cringeados
+facepalm	anime facepalm	se facepalmeó por	facepalmeados
+bruh	anime bruh	dijo bruh a	bruheados
+done	anime done	ya no aguanta a	agotados
+dead	anime dead inside	murió por dentro por	muertos por dentro
+sigh	anime sigh	suspiró por	suspirados
+tired	anime tired	se cansó de	cansados
+dramatic	anime dramatic	actuó dramático con	dramatizados
+gasp	anime gasp	jadeó sorprendido por	impactados
+shock	anime electric shock	electrocutó a	electrocutados
+faint	anime faint	se desmayó por	desmayados
+collapse	anime collapse	colapsó frente a	colapsados
+revive	anime revive	revivió a	revividos
+die	anime dramatic death	murió frente a	muertos
+wasted	anime wasted	quedó wasted con	wasteados
+rip	anime rip	descansó en paz con	despedidos
+ghost	anime ghost	fantasmeó a	ghosteados
+comfort	anime comfort	consoló a	consolados
+support	anime support	apoyó a	apoyados
+encourage	anime encourage	motivó a	motivados
+believe	anime believe	creyó en	apoyados
+protect	anime protect	protegió a	protegidos
+save	anime save	salvó a	salvados
+rescue	anime rescue	rescató a	rescatados
+heal	anime heal	sanó a	sanados
+bandage	anime bandage	vendó a	vendados
+medicine	anime medicine	dio medicina a	medicados
+care	anime take care	cuidó de	cuidados
+praise	anime praise	elogió a	elogiados
+thanks	anime thank you	agradeció a	agradecidos
+sorry	anime sorry	se disculpó con	disculpados
+forgive	anime forgive	perdonó a	perdonados
+eat	anime eating	comió frente a	vistos comiendo
+feed	anime feed	alimentó a	alimentados
+cook	anime cooking	cocinó para	alimentados
+bake	anime baking	horneó para	obsequiados con horneados
+drink	anime drink	bebió con	acompañados en la bebida
+coffee	anime coffee	tomó café con	compañeros de café
+tea	anime tea	tomó té con	compañeros de té
+beer	anime beer	bebió cerveza con	compañeros de cerveza
+sake	anime sake	tomó sake con	compañeros de sake
+drunk	anime drunk	se emborrachó con	emborrachados
+cheers	anime cheers toast	brindó con	celebrados con brindis
+lick	anime lick	lamió a	lamidos
+nom	anime nom cute	hizo ñam a	ñameados
+hungry	anime hungry	tuvo hambre con	hambreados
+yummy	anime yummy	disfrutó comida con	disfrutados
+share	anime share food	compartió comida con	compartidas comidas
+ramen	anime ramen	comió ramen con	rameneados
+icecream	anime ice cream	comió helado con	heladeados
+cake	anime cake	comió pastel con	pastelados
+candy	anime candy	comió dulces con	endulzados
+sleep	anime sleep	durmió junto a	acompañados
+nap	anime nap	tomó siesta con	siesteados
+sleepy	anime sleepy	tuvo sueño con	somnolientos
+yawn	anime yawn	bostezó frente a	hechos bostezar
+wake	anime wake up	despertó a	despertados
+dream	anime dream	soñó con	soñados
+nightmare	anime nightmare	tuvo pesadilla con	atormentados
+lazy	anime lazy	flojeó con	flojeados
+relax	anime relax	se relajó con	relajados
+rest	anime rest	descansó con	descansados
+blanket	anime blanket	arropó a	arropados
+pillow	anime pillow	lanzó almohada a	almohadazos
+dance	anime dance	bailó con	bailados
+waltz	anime waltz	valsó con	valseados
+sing	anime sing	cantó para	entonados
+karaoke	anime karaoke	cantó karaoke con	karaokeados
+music	anime music	escuchó música con	musicados
+guitar	anime guitar	tocó guitarra para	guitarreados
+piano	anime piano	tocó piano para	pianeados
+drum	anime drums	tocó batería para	drummeados
+headbang	anime headbang	headbangeó con	headbangeados
+rave	anime rave	raveó con	raveados
+vibe	anime vibing	vibeó con	vibeados
+groove	anime groove	grooveó con	grooveados
+play	anime playing games	jugó con	jugadores
+game	anime gaming	gameó con	gameados
+lose	anime lose	perdió contra	ganadores
+gg	anime good game	dijo GG a	felicitados
+noob	anime noob	llamó noob a	llamados noobs
+pro	anime pro gamer	proclamó pro a	proclamados pros
+camp	anime camp	acampó con	acampeados
+rps	anime rock paper scissors	jugó piedra papel tijera con	retados
+run	anime run	corrió hacia	perseguidos
+walk	anime walk	caminó con	acompañados
+fly	anime fly	voló con	compañeros de vuelo
+teleport	anime teleport	se teletransportó a	teletransportados
+dodge	anime dodge	esquivó a	esquivados
+fall	anime fall	cayó frente a	caídos
+trip	anime trip fall	tropezó frente a	tropezados
+slide	anime slide	se deslizó hacia	deslizados
+flip	anime flip	hizo flip ante	flippeados
+roll	anime roll	rodó hacia	rodados
+crawl	anime crawl	gateó hacia	gateados
+sneak	anime sneak	se escabulló hacia	espiados
+splash	anime splash water	salpicó a	salpicados
+spray	anime spray	roció a	rociados
+swim	anime swim	nadó con	compañeros de natación
+magic	anime magic	usó magia en	hechizados
+spell	anime cast spell	lanzó hechizo a	hechizados
+curse	anime curse	maldijo a	maldecidos
+bless	anime bless	bendijo a	bendecidos
+power	anime power up	se empoderó con	empoderados
+transform	anime transform	se transformó ante	testigos
+fusion	anime fusion	se fusionó con	fusionados
+summon	anime summon	invocó a	invocados
+banish	anime banish	desterró a	desterrados
+freeze	anime freeze	congeló a	congelados
+burn	anime fire	quemó a	quemados
+kamehameha	anime kamehameha	lanzó kamehameha a	kamehameheados
+rasengan	anime rasengan	lanzó rasengan a	rasenganeados
+uwu	anime uwu	hizo uwu a	uwueados
+owo	anime owo	hizo owo a	oweados
+nya	anime nya cat	hizo nya a	nyados
+meow	anime meow	maulló a	maullados
+wag	anime wag tail	movió la colita a	waggeados
+purr	anime purr	ronroneó a	ronroneados
+sniff	anime sniff	olfateó a	olfateados
+rawr	anime rawr	hizo rawr a	rawreados
+sparkle	anime sparkle eyes	brilló ante	deslumbrados
+kawaii	anime kawaii	actuó kawaii con	kawaiizados
+cute	anime cute	fue cute con	cuteados
+adorable	anime adorable	fue adorable con	adorados
+dab	anime dab	hizo dab a	dabbeados
+tpose	anime t pose	hizo T-pose ante	dominados
+default	anime default dance	default danceó a	defaulteados
+floss	anime floss dance	hizo floss a	flosseados
+rickroll	anime rick roll	rickrolleó a	rickrolleados
+prank	anime prank	bromeó a	prankeados
+trap	anime trap card	activó trap card a	trapeados
+ded	anime ded	murió ante	dedeados
+ascend	anime ascend	ascendió ante	ascendidos
+descend	anime descend	descendió ante	descendidos
+vanish	anime vanish	desapareció de	desaparecidos
+appear	anime appear	apareció ante	aparecidos
+poof	anime poof	hizo poof a	poofeados
+yeehaw	anime cowboy	hizo yeehaw a	yeehaweados
+ara	anime ara ara	hizo ara ara a	ara araeados
+rero	anime rero	hizo rero rero a	reroeados
+ora	anime ora ora	ORA ORA a	orados
+muda	anime muda muda	MUDA MUDA a	mudados
+za	anime za warudo	detuvo el tiempo ante	timeados
+teehee	anime teehee	hizo teehee a	teeheeados
+psycho	anime yandere	psicopateó a	acosados
+creep	anime creepy	creepeó a	creepeados
+simp	anime simp	simpeó a	simpeados
+stan	anime stan	staneó a	staneados
+sus	anime sus suspicious	fue sus con	suseados
+bonkai	anime bonkai	liberó bonkai ante	bonkaieados
+bankai	anime bankai	liberó bankai ante	bankaieados
+gear	anime gear second	activó gear ante	geareados
+plus	anime plus ultra	fue PLUS ULTRA con	plus ultrados
+detroit	anime detroit smash	DETROIT SMASH a	detroit smasheados
+texas	anime texas smash	TEXAS SMASH a	texas smasheados
+birthday	anime birthday	celebró cumpleaños con	festejados
+party	anime party	festejó con	partyeados
+gift	anime gift	dio regalo a	regalados
+present	anime present	sorprendió con regalo a	sorprendidos
+flower	anime give flower	dio flores a	floreados
+rose	anime rose	dio una rosa a	roseados
+chocolate	anime chocolate	dio chocolate a	chocolatados
+valentine	anime valentine	san valentineó a	enamorados
+xmas	anime christmas	deseó feliz navidad a	navideños
+newyear	anime new year	celebró año nuevo con	celebrantes
+halloween	anime halloween	asustó en halloween a	halloweeneados
+cosplay	anime cosplay	cosplayeó para	cosplayeados
+selfie	anime selfie	tomó selfie con	selfieados
+photo	anime photo	fotografió a	fotografiados
+call	anime phone call	llamó a	llamados
+text	anime texting	texteó a	texteados
+block	anime block	bloqueó a	bloqueados
+unblock	anime unblock	desbloqueó a	desbloqueados
+like	anime thumbs up	dio like a	likeados
+dislike	anime thumbs down	dio dislike a	dislikeados
+subscribe	anime subscribe	se suscribió a	suscritos
+follow	anime follow	siguió a	seguidos
+unfollow	anime unfollow	dejó de seguir a	unfolloweados
+clap	anime clap	aplaudió a	aplaudidos
+slowclap	anime slow clap	aplaudió lento a	aplaudidos sarcásticamente
+bow	anime bow	se inclinó ante	reverenciados
+salute	anime salute	saludó militarmente a	saludados
+pray	anime pray	rezó por	rezados
+wish	anime wish	deseó algo para	deseados
+point	anime point	señaló a	señalados
+shush	anime shush	calló a	callados
+silence	anime silence	silenció a	silenciados
+clean	anime clean	limpió para	beneficiados con limpieza
+work	anime work	trabajó con	compañeros de trabajo
+study	anime study	estudió con	compañeros de estudio
+read	anime read	leyó con	leídos
+write	anime write	escribió a	escritos
+draw	anime draw	dibujó a	dibujados
+paint	anime paint	pintó a	pintados
+build	anime build	construyó con	constructores
+break	anime break	rompió algo de	rotos
+fix	anime fix	arregló algo para	arreglados
+steal	anime steal	robó de	robados
+give	anime give	le dio algo a	recibidos
+take	anime take	tomó de	tomados
+grab	anime grab	agarró a	agarrados
+push	anime push	empujó a	empujados
+pull	anime pull	jaló a	jalados
+drag	anime drag	arrastró a	arrastrados
+lift	anime lift	levantó a	levantados
+drop	anime drop	dejó caer a	dropeados
+catch	anime catch	atrapó a	atrapados

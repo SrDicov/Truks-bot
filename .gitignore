@@ -1,0 +1,31 @@
+# Compilacion
+/target/
+**/target/
+
+# Secretos y sesion de WhatsApp (nunca versionar)
+/.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+session.db*
+wa_session.db*
+
+# Datos y caches de runtime
+*.log
+cache/
+help_cache.json
+baileys_store_cache.json
+statistics/
+assets/*.log
+assets/gatos_data.json
+crates/*/assets/*.log
+files/*
+!files/.gitkeep
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+*.swp

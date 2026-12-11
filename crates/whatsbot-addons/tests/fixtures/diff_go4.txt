@@ -1,0 +1,28 @@
+{"fn":"parse_clock","in":"0:03","ok":true,"out":3}
+{"fn":"parse_clock","in":"1:00:00","ok":true,"out":3600}
+{"fn":"parse_clock","in":"1:","ok":false,"out":0}
+{"fn":"parse_clock","in":":30","ok":false,"out":0}
+{"fn":"parse_clock","in":"abc","ok":false,"out":0}
+{"fn":"parse_clock","in":"12","ok":false,"out":0}
+{"fn":"parse_clock","in":"2:03:04","ok":true,"out":7384}
+{"fn":"parse_minutes","in":["15"],"ok":true,"out":15}
+{"fn":"parse_minutes","in":["2.6"],"ok":true,"out":3}
+{"fn":"parse_minutes","in":["0"],"ok":false,"out":0}
+{"fn":"parse_minutes","in":["-3"],"ok":false,"out":0}
+{"fn":"parse_minutes","in":["abc"],"ok":false,"out":0}
+{"fn":"parse_minutes","in":[""],"ok":true,"out":0}
+{"fn":"parse_minutes","in":[],"ok":true,"out":0}
+{"fn":"pin_duration","in":["1"],"out":604800}
+{"fn":"pin_duration","in":["2"],"out":2592000}
+{"fn":"pin_duration","in":["9"],"out":86400}
+{"fn":"pin_duration","in":[],"out":86400}
+{"fn":"love_porcentaje","in":["a@s.whatsapp.net","b@s.whatsapp.net"],"out":21}
+{"fn":"love_porcentaje","in":["b@s.whatsapp.net","a@s.whatsapp.net"],"out":21}
+{"fn":"love_porcentaje","in":["x","x"],"out":2}
+{"fn":"love_porcentaje","in":["","y"],"out":20}
+{"fn":"format_bytes","in":0,"out":"0 Bytes"}
+{"fn":"format_bytes","in":1023,"out":"1023 Bytes"}
+{"fn":"format_bytes","in":1024,"out":"1 KB"}
+{"fn":"format_bytes","in":1536,"out":"1.5 KB"}
+{"fn":"format_bytes","in":1048576,"out":"1 MB"}
+{"fn":"format_bytes","in":1572864,"out":"1.5 MB"}

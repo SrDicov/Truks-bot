@@ -1,0 +1,17 @@
+{"args":["20"],"command":"dado","ok":true,"prefix":",","restart":false,"texto":",dado 20"}
+{"args":[],"command":"moneda","ok":true,"prefix":"!","restart":false,"texto":"!moneda"}
+{"args":[],"command":"dado","ok":true,"prefix":"/","restart":false,"texto":"/DADO"}
+{"args":["20","extra"],"command":"dado","ok":true,"prefix":",","restart":false,"texto":",dado 20 extra"}
+{"args":["8"],"command":"dado","ok":true,"prefix":",","restart":false,"texto":",dado    8"}
+{"args":null,"command":"","ok":true,"prefix":",","restart":true,"texto":",restart"}
+{"args":null,"command":"","ok":true,"prefix":"!","restart":true,"texto":"  !restart  "}
+{"args":null,"command":"","ok":false,"prefix":"","restart":false,"texto":"dado 20"}
+{"args":null,"command":"","ok":false,"prefix":"","restart":false,"texto":""}
+{"args":null,"command":"","ok":false,"prefix":"","restart":false,"texto":","}
+{"args":null,"command":"","ok":false,"prefix":"","restart":false,"texto":" ,dado"}
+{"args":null,"command":"","ok":false,"prefix":"","restart":false,"texto":"#dado"}
+{"args":null,"command":"","ok":false,"prefix":"","restart":false,"texto":",  "}
+{"args":[],"command":"!doble","ok":true,"prefix":"!","restart":false,"texto":"!!doble"}
+{"args":[],"command":"dado\\n20","ok":true,"prefix":",","restart":false,"texto":",dado\\n20"}
+{"args":null,"command":"","ok":false,"prefix":"","restart":false,"texto":"，dado"}
+{"args":["2,5"],"command":"dado","ok":true,"prefix":",","restart":false,"texto":",Dado 2,5"}

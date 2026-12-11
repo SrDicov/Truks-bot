@@ -1,0 +1,6 @@
+#!/bin/sh
+# Rota el log del bot: guarda el dia anterior y trunca el vivo (fd O_APPEND sigue valido).
+L=/var/log/truksbot.log
+[ -s "$L" ] || exit 0
+cp "$L" "$L.1"
+: > "$L"
