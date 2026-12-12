@@ -139,7 +139,7 @@ fn categories() -> Vec<HelpCategory> {
         mk(
             "ai",
             "🤖 IA y Texto",
-            &["ia", "texto", "ai", "chat", "traduccion"],
+            &["ia", "texto", "ai", "traduccion"],
             false,
         ),
         mk(

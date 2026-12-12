@@ -52,6 +52,11 @@ impl Ocr {
     }
 }
 
+/// OCR local público (tesseract) para reutilizar desde `chat`.
+pub fn tesseract_local_pub(data: &[u8]) -> Result<String> {
+    tesseract_local(data)
+}
+
 /// OCR local con tesseract (español + inglés).
 fn tesseract_local(data: &[u8]) -> Result<String> {
     let dir = std::env::temp_dir().join(format!(

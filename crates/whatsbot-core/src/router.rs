@@ -10,7 +10,7 @@ use crate::context::Context;
 use crate::error::{CoreError, Result};
 use crate::log::{LogFn, default_logger};
 use crate::message::ReceivedMessage;
-use crate::parse::parse_command;
+use crate::parse::{parse_command, wake_word_command};
 use crate::store::{Store, pure_pn};
 use crate::transport::Transport;
 
@@ -340,7 +340,9 @@ impl Router {
 
         self.feed_push_name(msg);
 
-        let Some(parsed) = parse_command(&text, &self.prefix_list()) else {
+        let Some(parsed) = parse_command(&text, &self.prefix_list())
+            .or_else(|| wake_word_command(&text))
+        else {
             return;
         };
 

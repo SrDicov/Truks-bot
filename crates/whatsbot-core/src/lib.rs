@@ -19,7 +19,7 @@ pub use context::Context;
 pub use error::{CoreError, Result};
 pub use jid::Jid;
 pub use message::{ContextInfo, Message, ReceivedMessage};
-pub use parse::{ParsedCommand, normalize_command, parse_command};
+pub use parse::{ParsedCommand, WAKE_WORDS, normalize_command, parse_command, wake_word_command};
 pub use router::{Addon, BackgroundFn, Router};
 pub use store::{Store, pure_pn};
 

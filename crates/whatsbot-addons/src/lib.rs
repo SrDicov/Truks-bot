@@ -124,6 +124,7 @@ pub fn register_all(router: &Router) {
                 })
                 .clone(),
         ));
+        // `Chat::new()` ya carga assets/chatSummaries.json al construirse.
     }
     router.register(Arc::new(cita::Cita::new()));
     router.register(Arc::new(cortisol::Cortisol::new()));

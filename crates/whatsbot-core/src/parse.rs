@@ -18,6 +18,38 @@ pub fn normalize_command(cmd: &str) -> String {
     cmd.trim().to_lowercase()
 }
 
+/// Palabras que invocan al chat sin prefijo (como token completo).
+pub const WAKE_WORDS: [&str; 2] = ["truks", "jarvis"];
+
+/// Si `text` contiene `truks`/`jarvis` como palabra completa (en cualquier
+/// posición, sin importar mayúsculas ni puntuación pegada), lo convierte en
+/// una invocación a `c` con el resto del texto como argumentos. Si solo está
+/// la palabra, `args` queda vacío. `normalize` es minúsculas sin acentos,
+/// igual que el resto del router.
+pub fn wake_word_command(text: &str) -> Option<ParsedCommand> {
+    let token = |t: &str| {
+        t.trim_matches(|c: char| !c.is_alphanumeric())
+            .to_lowercase()
+    };
+    let fields: Vec<&str> = text.split_whitespace().collect();
+    let idx = fields.iter().position(|f| {
+        let t = token(f);
+        WAKE_WORDS.contains(&t.as_str())
+    })?;
+    let args: Vec<String> = fields
+        .iter()
+        .enumerate()
+        .filter(|(i, _)| *i != idx)
+        .map(|(_, f)| f.to_string())
+        .collect();
+    Some(ParsedCommand {
+        prefix: String::new(),
+        command: "c".to_string(),
+        args,
+        restart: false,
+    })
+}
+
 /// Interpreta el texto con las reglas del bot original:
 /// - `<prefijo>restart` (con cualquier prefijo) marca reinicio;
 /// - el prefijo se busca con `starts_with` sobre el texto **sin** recortar;
@@ -207,6 +239,24 @@ mod tests {
         assert_eq!(parsed.prefix, "#");
         assert_eq!(parsed.command, "dado");
         assert!(parse_command(",dado", &["#".to_string()]).is_none());
+    }
+
+    #[test]
+    fn wake_word_extrae_resto() {
+        for (texto, args) in [
+            ("truks hola", vec!["hola"]),
+            ("hola TRUKS, ¿qué tal?", vec!["hola", "¿qué", "tal?"]),
+            ("Jarvis", vec![]),
+            ("  jarvis  ", vec![]),
+            ("oye, jarvis: revisa esto", vec!["oye,", "revisa", "esto"]),
+        ] {
+            let parsed = wake_word_command(texto).unwrap_or_else(|| panic!("debía disparar: {texto:?}"));
+            assert_eq!(parsed.command, "c", "{texto:?}");
+            assert_eq!(parsed.args, args.iter().map(|s| s.to_string()).collect::<Vec<_>>(), "{texto:?}");
+        }
+        assert!(wake_word_command("truksa hola").is_none());
+        assert!(wake_word_command("hola mundo").is_none());
+        assert!(wake_word_command("").is_none());
     }
 
     #[test]
