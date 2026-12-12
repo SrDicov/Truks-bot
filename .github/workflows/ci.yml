@@ -9,6 +9,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Dependencias del sistema (ffmpeg/tesseract para tests reales)
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg tesseract-ocr
       - uses: dtolnay/rust-toolchain@stable
         with:
           components: clippy
