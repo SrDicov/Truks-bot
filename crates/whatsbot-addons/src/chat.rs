@@ -3220,6 +3220,13 @@ impl Chat {
     fn search_ddg(&self, query: &str) -> Result<String> {
         let q = whatsbot_core::url_encode(query);
         let url = format!("{}?q={q}&kl=es-es", self.ddg_url.trim_end_matches('/'));
+        if let Ok(parsed) = url::Url::parse(&url) {
+            if crate::dl_disk::url_es_privada(&parsed) {
+                return Err(whatsbot_core::CoreError::Message(
+                    "URL de búsqueda privada rechazada".into(),
+                ));
+            }
+        }
         let resp = self.http.get(&url).header("User-Agent", "Mozilla/5.0").send()
             .map_err(|e| whatsbot_core::CoreError::Message(e.to_string()))?;
         let status = resp.status();
