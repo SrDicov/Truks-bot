@@ -76,9 +76,19 @@ fn tesseract_local(data: &[u8]) -> Result<String> {
             "-l".into(),
             "spa+eng".into(),
         ];
-        let salida =
-            crate::sa::run_timeout("tesseract-ocr", &args, std::time::Duration::from_secs(60))
-                .map_err(|err| CoreError::Message(format!("tesseract: {err}")))?;
+        // Alpine expone `tesseract-ocr` (alias); Debian/Ubuntu solo `tesseract`.
+        let salida = match crate::sa::run_timeout(
+            "tesseract-ocr",
+            &args,
+            std::time::Duration::from_secs(60),
+        ) {
+            Ok(s) => Ok(s),
+            Err(e) if e.kind() == std::io::ErrorKind::NotFound => {
+                crate::sa::run_timeout("tesseract", &args, std::time::Duration::from_secs(60))
+            }
+            Err(e) => Err(e),
+        }
+        .map_err(|err| CoreError::Message(format!("tesseract: {err}")))?;
         if !salida.status.success() {
             return Err(CoreError::Message(format!(
                 "tesseract: {} ({})",
